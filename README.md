@@ -1,6 +1,6 @@
 # Infrastructure & Reliability Engineering
 
-**Linux · Cloud Operations · Site Reliability · Observability · Automation**
+**Linux · Cloud Operations · Site Reliability · Observability · Automation · Astrophysics**
 
 I work on the operational side of technology: keeping production systems reliable, understanding failure modes, making infrastructure maintainable, and reducing avoidable work through sensible automation. My approach emphasizes clear ownership, useful telemetry, practical engineering, and straightforward documentation.
 
@@ -38,7 +38,7 @@ I prefer maintainable solutions over unnecessary complexity and favor reliabilit
 
 ---
 
-*This profile focuses on technical interests and capabilities. It does not contain personal identity, employment history, or contact details.*
+*This profile focuses on technical interests and capabilities. It does not contain personal identity, education, research publications, employment history, or contact details.*
 
 
 - Also accepting donations via [GoFundMe](https://www.gofundme.com/f/help-homeless-site-reliability-engineer)
