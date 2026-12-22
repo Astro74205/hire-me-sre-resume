@@ -40,5 +40,3 @@ I prefer maintainable solutions over unnecessary complexity and favor reliabilit
 
 *This profile focuses on technical interests and capabilities. It does not contain personal identity, education, research publications, employment history, or contact details.*
 
-
-- Also accepting donations via [GoFundMe](https://www.gofundme.com/f/help-homeless-site-reliability-engineer)
